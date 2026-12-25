@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#080F18</color>
+    <color name="vuta_ink">#080F18</color>
+    <color name="vuta_panel">#121F2D</color>
+    <color name="vuta_champagne">#F0D19A</color>
+    <color name="vuta_teal">#78DED5</color>
+</resources>
